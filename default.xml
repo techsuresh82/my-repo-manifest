@@ -1,0 +1,10 @@
+<manifest>
+  <remote name="github" fetch="https://github.com/" />
+  <default revision="main" remote="github" sync-j="4" />
+
+  <!-- A few small open source repos -->
+  <project name="octocat/Hello-World" path="hello-world" />
+  <project name="torvalds/test-tlb" path="test-tlb" />
+  <project name="git/git" path="git-source" revision="master" />
+</manifest>
+
